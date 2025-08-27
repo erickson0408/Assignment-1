@@ -1,0 +1,53 @@
+
+<?php
+$age = 20;
+
+if ($age >= 18) {
+    echo "You are old enough to vote.";
+}
+?>
+
+
+<?php
+$temperature = 15;
+
+if ($temperature > 25) {
+    echo "It's a hot day!";
+} else {
+    echo "It's a cool day!";
+}
+?>
+
+
+<?php
+$score = 72;
+
+if ($score >= 90) {
+    echo "Grade: A";
+} elseif ($score >= 75) {
+    echo "Grade: B";
+} elseif ($score >= 60) {
+    echo "Grade: C";
+} else {
+    echo "Grade: F";
+}
+?>
+
+
+<?php
+$day = "Wednesday";
+
+switch ($day) {
+    case "Monday":
+        echo "Start of the week!";
+        break;
+    case "Wednesday":
+        echo "Midweek already!";
+        break;
+    case "Friday":
+        echo "Weekend is near!";
+        break;
+    default:
+        echo "Just another day.";
+}
+?>
